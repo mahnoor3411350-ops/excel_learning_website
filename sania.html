@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sania | Excel Academy</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html"><span class="brand-mark">X</span> Excel Academy</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-label="Toggle">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="mahnoor.html">Mahnoor</a></li>
+          <li class="nav-item"><a class="nav-link active" href="sania.html">Sania</a></li>
+          <li class="nav-item"><a class="nav-link" href="noor.html">Noor</a></li>
+          <li class="nav-item"><a class="nav-link" href="eman.html">Eman</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main style="padding-top:72px">
+
+    <!-- HERO BAND -->
+    <div class="member-page-hero" style="background:linear-gradient(120deg,#0c3826,#16864b)">
+      <div class="container">
+        <div class="hello-greeting">Hello! 👋</div>
+        <div class="member-page-name">Sania</div>
+        <p class="member-page-intro">I am a <strong>BSCS 1st Semester</strong> student. In this presentation I have covered the <strong>Insert Tab</strong> of Microsoft Excel — including all groups, charts, and shortcut keys.</p>
+      </div>
+    </div>
+
+    <section class="section-pad" id="insert">
+      <div class="container">
+
+        <div class="section-heading text-center">
+          <span class="section-tag">INSERT TAB</span>
+          <h2>The Insert Tab — Complete Guide</h2>
+          <p>The Insert Tab is the second tab on the Ribbon. It is used to insert objects into the worksheet such as <strong>tables, pictures, shapes, charts, links, and symbols</strong>.</p>
+        </div>
+
+        <!-- Insert Tab Ribbon diagram -->
+        <div class="content-card mb-5 text-center p-3">
+          <svg viewBox="0 0 760 90" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:760px">
+            <rect width="760" height="90" rx="8" fill="#f5f9f6" stroke="#e5ece7" stroke-width="1"/>
+            <rect y="0" width="760" height="30" fill="#e9f6ee" stroke="#c8dece" stroke-width="0.8"/>
+            <text x="10"  y="20" fill="#68766e" font-size="10" font-family="sans-serif">File</text>
+            <text x="40"  y="20" fill="#68766e" font-size="10" font-family="sans-serif">Home</text>
+            <rect x="76" y="0" width="50" height="30" fill="#103d2a" rx="4 4 0 0"/>
+            <text x="101" y="20" fill="#fff" font-size="10" font-family="sans-serif" text-anchor="middle" font-weight="700">Insert</text>
+            <text x="134" y="20" fill="#68766e" font-size="10" font-family="sans-serif">Page Layout</text>
+            <text x="202" y="20" fill="#68766e" font-size="10" font-family="sans-serif">Formulas</text>
+            <text x="254" y="20" fill="#68766e" font-size="10" font-family="sans-serif">Data</text>
+            <rect y="30" width="760" height="60" fill="#fff"/>
+            <rect y="32" x="4"   width="92" height="54" rx="4" fill="#f5f9f6" stroke="#d4e5d8"/>
+            <text x="50"  y="55" fill="#16864b" font-size="14" text-anchor="middle">🗃️</text>
+            <text x="50"  y="68" fill="#17251d" font-size="8"  text-anchor="middle" font-family="sans-serif" font-weight="700">Tables</text>
+            <text x="50"  y="80" fill="#999"    font-size="7"  text-anchor="middle" font-family="sans-serif">PivotTable, Table</text>
+            <rect y="32" x="100" width="92" height="54" rx="4" fill="#f5f9f6" stroke="#d4e5d8"/>
+            <text x="146" y="55" fill="#16864b" font-size="14" text-anchor="middle">🖼️</text>
+            <text x="146" y="68" fill="#17251d" font-size="8"  text-anchor="middle" font-family="sans-serif" font-weight="700">Illustrations</text>
+            <text x="146" y="80" fill="#999"    font-size="7"  text-anchor="middle" font-family="sans-serif">Pictures, Shapes</text>
+            <rect y="32" x="196" width="92" height="54" rx="4" fill="#f5f9f6" stroke="#d4e5d8"/>
+            <text x="242" y="55" fill="#16864b" font-size="14" text-anchor="middle">📊</text>
+            <text x="242" y="68" fill="#17251d" font-size="8"  text-anchor="middle" font-family="sans-serif" font-weight="700">Charts</text>
+            <text x="242" y="80" fill="#999"    font-size="7"  text-anchor="middle" font-family="sans-serif">Bar, Pie, Line…</text>
+            <rect y="32" x="292" width="92" height="54" rx="4" fill="#f5f9f6" stroke="#d4e5d8"/>
+            <text x="338" y="55" fill="#16864b" font-size="14" text-anchor="middle">🔤</text>
+            <text x="338" y="68" fill="#17251d" font-size="8"  text-anchor="middle" font-family="sans-serif" font-weight="700">Text</text>
+            <text x="338" y="80" fill="#999"    font-size="7"  text-anchor="middle" font-family="sans-serif">TextBox, WordArt</text>
+            <rect y="32" x="388" width="92" height="54" rx="4" fill="#f5f9f6" stroke="#d4e5d8"/>
+            <text x="434" y="55" fill="#16864b" font-size="14" text-anchor="middle">📈</text>
+            <text x="434" y="68" fill="#17251d" font-size="8"  text-anchor="middle" font-family="sans-serif" font-weight="700">Sparklines</text>
+            <text x="434" y="80" fill="#999"    font-size="7"  text-anchor="middle" font-family="sans-serif">Line, Column</text>
+            <rect y="32" x="484" width="92" height="54" rx="4" fill="#f5f9f6" stroke="#d4e5d8"/>
+            <text x="530" y="55" fill="#16864b" font-size="14" text-anchor="middle">🔗</text>
+            <text x="530" y="68" fill="#17251d" font-size="8"  text-anchor="middle" font-family="sans-serif" font-weight="700">Links</text>
+            <text x="530" y="80" fill="#999"    font-size="7"  text-anchor="middle" font-family="sans-serif">Hyperlink</text>
+            <rect y="32" x="580" width="92" height="54" rx="4" fill="#f5f9f6" stroke="#d4e5d8"/>
+            <text x="626" y="55" fill="#16864b" font-size="14" text-anchor="middle">Ω</text>
+            <text x="626" y="68" fill="#17251d" font-size="8"  text-anchor="middle" font-family="sans-serif" font-weight="700">Symbols</text>
+            <text x="626" y="80" fill="#999"    font-size="7"  text-anchor="middle" font-family="sans-serif">Symbol, Equation</text>
+          </svg>
+        </div>
+
+        <!-- Groups -->
+        <div class="row g-4">
+
+          <div class="col-md-6 col-lg-4">
+            <div class="feature-card h-100">
+              <i class="bi bi-table"></i>
+              <h3>1. Tables Group</h3>
+              <p><strong>PivotTable:</strong> The most powerful data analysis tool in Excel. It summarizes large amounts of data automatically — you can group, filter, and calculate totals without writing a single formula.</p>
+              <p><strong>Table:</strong> Converts a plain data range into a structured, formatted table with built-in sorting, filtering, and automatic expansion when you add new rows.</p>
+              <div class="definition-strip" style="font-size:.82rem">Insert → PivotTable &nbsp;|&nbsp; Insert → Table</div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="feature-card h-100">
+              <i class="bi bi-image"></i>
+              <h3>2. Illustrations Group</h3>
+              <p><strong>Pictures:</strong> Insert any image from your computer into the worksheet.</p>
+              <p><strong>Online Pictures:</strong> Search for and insert an image directly from the internet.</p>
+              <p><strong>Shapes:</strong> Draw lines, arrows, rectangles, circles, stars, and many other shapes.</p>
+              <p><strong>SmartArt:</strong> Insert professional diagrams such as flowcharts, hierarchies, and process diagrams.</p>
+              <p><strong>Screenshot:</strong> Take a snapshot of any open window and insert it directly.</p>
+              <div class="definition-strip" style="font-size:.82rem">Insert → Illustrations → Pictures / Shapes</div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="feature-card h-100">
+              <i class="bi bi-bar-chart-fill"></i>
+              <h3>3. Charts Group</h3>
+              <p>Charts turn numbers into visual pictures that are much easier to understand. First select your data, then go to Insert → Chart.</p>
+              <p><strong>Column:</strong> Compare values across categories.<br>
+              <strong>Line:</strong> Show trends over time.<br>
+              <strong>Pie:</strong> Show parts of a whole (percentages).<br>
+              <strong>Bar:</strong> Horizontal comparison.<br>
+              <strong>Area:</strong> Show volume or quantity over time.<br>
+              <strong>Scatter:</strong> Show the relationship between two variables.</p>
+              <div class="definition-strip" style="font-size:.82rem">Select data → Insert → Recommended Charts</div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="feature-card h-100">
+              <i class="bi bi-fonts"></i>
+              <h3>4. Text Group</h3>
+              <p><strong>Text Box:</strong> Draw a free-floating text box anywhere on the sheet — the text is not tied to a specific cell.</p>
+              <p><strong>Header &amp; Footer:</strong> Add text that prints at the top or bottom of every page, such as a title or page number.</p>
+              <p><strong>WordArt:</strong> Insert stylish, decorative text — great for titles and headings in a presentation.</p>
+              <p><strong>Signature Line:</strong> Add a placeholder for a digital signature.</p>
+              <div class="definition-strip" style="font-size:.82rem">Insert → Text → Text Box / WordArt</div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="feature-card h-100">
+              <i class="bi bi-graph-up"></i>
+              <h3>5. Sparklines Group</h3>
+              <p>Sparklines are tiny mini-charts that fit inside a <strong>single cell</strong>. They show the trend of a row of data at a glance, without taking up much space on the sheet.</p>
+              <p>They are especially useful in dashboards and reports where you want a quick visual summary next to the data.</p>
+              <p><strong>Types:</strong> Line, Column, Win/Loss.</p>
+              <div class="definition-strip" style="font-size:.82rem">Insert → Sparklines → Line / Column</div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="feature-card h-100">
+              <i class="bi bi-link-45deg"></i>
+              <h3>6. Links Group</h3>
+              <p><strong>Hyperlink (Ctrl+K):</strong> Links any cell or text to a website, an email address, another file, or even a different location within the same workbook.</p>
+              <p>When you click the link, it opens the target directly. Very useful in reports and dashboards to connect related information.</p>
+              <div class="definition-strip" style="font-size:.82rem">Insert → Links → Insert Link &nbsp;(Ctrl+K)</div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="feature-card h-100">
+              <i class="bi bi-at"></i>
+              <h3>7. Symbols Group</h3>
+              <p><strong>Symbol:</strong> Inserts special characters that are not available on the keyboard, such as ©, ®, ™, Greek letters (α, β, γ, δ), and mathematical signs (±, ≤, ≥).</p>
+              <p><strong>Equation:</strong> Inserts properly formatted mathematical equations, such as the quadratic formula or Pythagoras' theorem, using a built-in equation editor.</p>
+              <div class="definition-strip" style="font-size:.82rem">Insert → Symbols → Symbol / Equation</div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Insert Tab Shortcut Keys -->
+        <div class="section-heading text-center mt-5 mb-4">
+          <span class="section-tag">SHORTCUTS</span>
+          <h2>Insert Tab Shortcut Keys</h2>
+        </div>
+        <div class="shortcut-group mb-5">
+          <div class="shortcut-group-title"><i class="bi bi-plus-circle me-2"></i>Insert Tab Shortcuts</div>
+          <div class="row">
+            <div class="col-md-6">
+              <div class="shortcut-row"><kbd>Ctrl + T</kbd><span>Insert a Table (Format as Table)</span></div>
+              <div class="shortcut-row"><kbd>Ctrl + L</kbd><span>Create a Table (same as Ctrl+T)</span></div>
+              <div class="shortcut-row"><kbd>Alt + N + V</kbd><span>Insert a PivotTable</span></div>
+              <div class="shortcut-row"><kbd>Alt + N + P</kbd><span>Insert a Picture from file</span></div>
+              <div class="shortcut-row"><kbd>Alt + N + SH</kbd><span>Insert a Shape</span></div>
+            </div>
+            <div class="col-md-6">
+              <div class="shortcut-row"><kbd>Alt + F1</kbd><span>Insert a Chart (embedded in sheet)</span></div>
+              <div class="shortcut-row"><kbd>F11</kbd><span>Insert a Chart in a new sheet</span></div>
+              <div class="shortcut-row"><kbd>Ctrl + K</kbd><span>Insert a Hyperlink</span></div>
+              <div class="shortcut-row"><kbd>Alt + N + X</kbd><span>Insert a Text Box</span></div>
+              <div class="shortcut-row"><kbd>Alt + N + U</kbd><span>Insert a Symbol</span></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Chart Types Table -->
+        <div class="section-heading text-center mt-2 mb-4">
+          <span class="section-tag">CHARTS</span>
+          <h2>Chart Types — When to Use Each One</h2>
+        </div>
+        <div class="table-responsive formula-table-wrap">
+          <table class="table formula-table align-middle mb-0">
+            <thead><tr><th>Chart Type</th><th>Best used for</th><th>Example</th></tr></thead>
+            <tbody>
+              <tr><td><span class="function-pill">Column</span></td><td>Comparing values across different categories</td><td>Sales figures for January, February, March</td></tr>
+              <tr><td><span class="function-pill">Line</span></td><td>Showing change or trends over time</td><td>Monthly temperature readings</td></tr>
+              <tr><td><span class="function-pill">Pie</span></td><td>Showing parts of a whole as percentages</td><td>How a budget is divided</td></tr>
+              <tr><td><span class="function-pill">Bar</span></td><td>Horizontal comparison of categories</td><td>Students' exam marks</td></tr>
+              <tr><td><span class="function-pill">Area</span></td><td>Showing volume or cumulative quantity over time</td><td>Yearly population growth</td></tr>
+              <tr><td><span class="function-pill">Scatter</span></td><td>Showing the relationship between two variables</td><td>Height vs. Weight</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="text-center mt-5">
+          <a href="index.html" class="btn btn-outline-success me-3"><i class="bi bi-arrow-left me-2"></i>Back to Home</a>
+          <a href="noor.html" class="btn btn-excel">Next: Noor's Page <i class="bi bi-arrow-right ms-2"></i></a>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+      <a class="footer-brand" href="index.html"><span class="brand-mark">X</span> Excel Academy</a>
+      <p class="mb-0">Group Presentation | Mahnoor · Sania · Noor · Eman</p>
+      <span>© <span id="year"></span> Excel Academy</span>
+    </div>
+  </footer>
+
+  <button id="backToTop" class="back-to-top" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

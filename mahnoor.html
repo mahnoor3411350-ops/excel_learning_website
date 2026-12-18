@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mahnoor | Excel Academy</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html"><span class="brand-mark">X</span> Excel Academy</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-label="Toggle">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" href="mahnoor.html">Mahnoor</a></li>
+          <li class="nav-item"><a class="nav-link" href="sania.html">Sania</a></li>
+          <li class="nav-item"><a class="nav-link" href="noor.html">Noor</a></li>
+          <li class="nav-item"><a class="nav-link" href="eman.html">Eman</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main style="padding-top:72px">
+
+    <!-- HERO -->
+    <div class="member-page-hero" style="background:linear-gradient(120deg,#0c3826,#16864b)">
+      <div class="container">
+        <div class="hello-greeting">Hello! 👋</div>
+        <div class="member-page-name">Mahnoor</div>
+
+        <!-- Web Developer badge -->
+        <div class="webdev-badge">
+          <i class="bi bi-code-slash"></i>
+          <div>
+            <span class="webdev-title">Web Developer</span>
+            <span class="webdev-sub">This entire website was designed and built by Mahnoor</span>
+          </div>
+        </div>
+
+        <p class="member-page-intro">
+          I am a <strong>BSCS 1st Semester</strong> student. I built this website using <strong>HTML, CSS, Bootstrap 5,</strong> and <strong>JavaScript</strong> for our group presentation on Microsoft Excel.<br>
+          In this presentation I have covered the <strong>Page Layout Tab</strong> and the <strong>Formulas Tab</strong> — with detailed explanations and shortcut keys.
+        </p>
+      </div>
+    </div>
+
+    <!-- PAGE LAYOUT TAB -->
+    <section class="section-pad" id="pagelayout">
+      <div class="container">
+        <div class="section-heading text-center">
+          <span class="section-tag">PAGE LAYOUT TAB</span>
+          <h2>The Page Layout Tab</h2>
+          <p>The Page Layout Tab controls how your worksheet looks when it is <strong>printed on paper</strong>. It contains settings for page size, margins, orientation, and gridlines.</p>
+        </div>
+
+        <!-- Ribbon diagram -->
+        <div class="content-card mb-5 text-center p-3">
+          <svg viewBox="0 0 760 90" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:760px">
+            <rect width="760" height="90" rx="8" fill="#f5f9f6" stroke="#e5ece7" stroke-width="1"/>
+            <rect y="0" width="760" height="28" fill="#e9f6ee" stroke="#c8dece" stroke-width="0.8"/>
+            <text x="10"  y="18" fill="#68766e" font-size="10" font-family="sans-serif">File</text>
+            <text x="40"  y="18" fill="#68766e" font-size="10" font-family="sans-serif">Home</text>
+            <text x="80"  y="18" fill="#68766e" font-size="10" font-family="sans-serif">Insert</text>
+            <rect x="116" y="0" width="80" height="28" fill="#103d2a" rx="4 4 0 0"/>
+            <text x="156" y="18" fill="#fff" font-size="10" font-family="sans-serif" text-anchor="middle" font-weight="700">Page Layout</text>
+            <text x="202" y="18" fill="#68766e" font-size="10" font-family="sans-serif">Formulas</text>
+            <text x="254" y="18" fill="#68766e" font-size="10" font-family="sans-serif">Data</text>
+            <rect y="28" width="760" height="62" fill="#fff"/>
+            <!-- Themes -->
+            <rect y="31" x="4"   width="85" height="54" rx="4" fill="#f5f9f6" stroke="#d4e5d8"/>
+            <text x="46"  y="55" fill="#16864b" font-size="14" text-anchor="middle">🎨</text>
+            <text x="46"  y="68" fill="#17251d" font-size="8"  text-anchor="middle" font-family="sans-serif" font-weight="700">Themes</text>
+            <text x="46"  y="80" fill="#999"    font-size="7"  text-anchor="middle" font-family="sans-serif">Colors, Fonts</text>
+            <!-- Page Setup -->
+            <rect y="31" x="93"  width="140" height="54" rx="4" fill="#f5f9f6" stroke="#d4e5d8"/>
+            <text x="163" y="55" fill="#16864b" font-size="14" text-anchor="middle">📄</text>
+            <text x="163" y="68" fill="#17251d" font-size="8"  text-anchor="middle" font-family="sans-serif" font-weight="700">Page Setup</text>
+            <text x="163" y="80" fill="#999"    font-size="7"  text-anchor="middle" font-family="sans-serif">Margins, Orientation, Size, Print Area</text>
+            <!-- Scale to Fit -->
+            <rect y="31" x="237" width="120" height="54" rx="4" fill="#f5f9f6" stroke="#d4e5d8"/>
+            <text x="297" y="55" fill="#16864b" font-size="14" text-anchor="middle">🔭</text>
+            <text x="297" y="68" fill="#17251d" font-size="8"  text-anchor="middle" font-family="sans-serif" font-weight="700">Scale to Fit</text>
+            <text x="297" y="80" fill="#999"    font-size="7"  text-anchor="middle" font-family="sans-serif">Width, Height, Scale</text>
+            <!-- Sheet Options -->
+            <rect y="31" x="361" width="120" height="54" rx="4" fill="#f5f9f6" stroke="#d4e5d8"/>
+            <text x="421" y="55" fill="#16864b" font-size="14" text-anchor="middle">🗒️</text>
+            <text x="421" y="68" fill="#17251d" font-size="8"  text-anchor="middle" font-family="sans-serif" font-weight="700">Sheet Options</text>
+            <text x="421" y="80" fill="#999"    font-size="7"  text-anchor="middle" font-family="sans-serif">Gridlines, Headings</text>
+            <!-- Arrange -->
+            <rect y="31" x="485" width="100" height="54" rx="4" fill="#f5f9f6" stroke="#d4e5d8"/>
+            <text x="535" y="55" fill="#16864b" font-size="14" text-anchor="middle">🗂️</text>
+            <text x="535" y="68" fill="#17251d" font-size="8"  text-anchor="middle" font-family="sans-serif" font-weight="700">Arrange</text>
+            <text x="535" y="80" fill="#999"    font-size="7"  text-anchor="middle" font-family="sans-serif">Bring Forward, Send Back</text>
+          </svg>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4">
+            <div class="feature-card h-100">
+              <i class="bi bi-palette" style="color:#16864b;background:#e9f6ee"></i>
+              <h3>1. Themes Group</h3>
+              <p>A <strong>Theme</strong> is a set of colours, fonts, and effects that is applied to the entire workbook at once. Changing the theme gives the whole spreadsheet a consistent, professional look without manually formatting each element.</p>
+              <div class="definition-strip" style="font-size:.82rem">Page Layout → Themes → Choose a theme</div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="feature-card h-100">
+              <i class="bi bi-file-earmark-ruled" style="color:#16864b;background:#e9f6ee"></i>
+              <h3>2. Page Setup Group</h3>
+              <p><strong>Margins:</strong> Sets the blank space around the edges of the printed page (Normal, Wide, Narrow, or Custom).</p>
+              <p><strong>Orientation:</strong> Portrait (tall) or Landscape (wide).</p>
+              <p><strong>Size:</strong> Choose the paper size — A4, Letter, Legal.</p>
+              <p><strong>Print Area:</strong> Select which part of the worksheet to print.</p>
+              <p><strong>Breaks:</strong> Insert page breaks to control where a new page starts.</p>
+              <div class="definition-strip" style="font-size:.82rem">Shortcut: <kbd>Alt + P + M</kbd> for Margins &nbsp;|&nbsp; <kbd>Alt + P + O</kbd> for Orientation</div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="feature-card h-100">
+              <i class="bi bi-aspect-ratio" style="color:#16864b;background:#e9f6ee"></i>
+              <h3>3. Scale to Fit Group</h3>
+              <p>These settings shrink or enlarge the printed output to fit a specific number of pages.</p>
+              <p><strong>Width:</strong> Force all columns to fit into a set number of pages wide.</p>
+              <p><strong>Height:</strong> Force all rows to fit into a set number of pages tall.</p>
+              <p><strong>Scale:</strong> Manually set a zoom percentage for the printed output.</p>
+              <div class="definition-strip" style="font-size:.82rem">Useful when data is slightly too wide to fit on one page.</div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="feature-card h-100">
+              <i class="bi bi-grid-3x3" style="color:#16864b;background:#e9f6ee"></i>
+              <h3>4. Sheet Options Group</h3>
+              <p><strong>Gridlines — View:</strong> Show or hide the grey grid lines on screen.</p>
+              <p><strong>Gridlines — Print:</strong> Include or exclude grid lines on the printed page.</p>
+              <p><strong>Headings — View:</strong> Show or hide the row numbers and column letters on screen.</p>
+              <p><strong>Headings — Print:</strong> Print the row numbers and column letters on paper.</p>
+              <div class="definition-strip" style="font-size:.82rem">By default, gridlines are visible on screen but not printed.</div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="feature-card h-100">
+              <i class="bi bi-layers" style="color:#16864b;background:#e9f6ee"></i>
+              <h3>5. Arrange Group</h3>
+              <p>When you have multiple objects (pictures, shapes, charts) overlapping on a sheet, Arrange controls their stacking order.</p>
+              <p><strong>Bring Forward / Send Backward:</strong> Move an object in front of or behind another.</p>
+              <p><strong>Align:</strong> Line objects up neatly — left, centre, right, top, middle, bottom.</p>
+              <p><strong>Group:</strong> Combine multiple objects so they move and resize together.</p>
+              <div class="definition-strip" style="font-size:.82rem">Most useful when designing dashboards with charts and shapes.</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Page Layout Shortcuts -->
+        <div class="section-heading text-center mt-5 mb-4">
+          <span class="section-tag">SHORTCUTS</span>
+          <h2>Page Layout Shortcut Keys</h2>
+        </div>
+        <div class="shortcut-group">
+          <div class="shortcut-group-title"><i class="bi bi-file-earmark-ruled me-2"></i>Page Layout Tab Shortcuts</div>
+          <div class="row">
+            <div class="col-md-6">
+              <div class="shortcut-row"><kbd>Alt + P + M</kbd><span>Open Margins settings</span></div>
+              <div class="shortcut-row"><kbd>Alt + P + O</kbd><span>Change page Orientation</span></div>
+              <div class="shortcut-row"><kbd>Alt + P + Z</kbd><span>Change paper Size</span></div>
+              <div class="shortcut-row"><kbd>Alt + P + R + A</kbd><span>Set Print Area</span></div>
+            </div>
+            <div class="col-md-6">
+              <div class="shortcut-row"><kbd>Alt + P + B + I</kbd><span>Insert a page Break</span></div>
+              <div class="shortcut-row"><kbd>Alt + P + G + V</kbd><span>Toggle Gridlines on screen</span></div>
+              <div class="shortcut-row"><kbd>Alt + P + H + V</kbd><span>Toggle row/column Headings</span></div>
+              <div class="shortcut-row"><kbd>Ctrl + P</kbd><span>Open Print dialog (Page Layout preview)</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FORMULAS TAB -->
+    <section class="section-pad soft-bg" id="formulastab">
+      <div class="container">
+        <div class="section-heading text-center">
+          <span class="section-tag">FORMULAS TAB</span>
+          <h2>The Formulas Tab</h2>
+          <p>The Formulas Tab contains tools for <strong>inserting, auditing, and managing formulas and functions</strong>. It is the most important tab for calculations in Excel.</p>
+        </div>
+
+        <!-- Ribbon diagram -->
+        <div class="content-card mb-5 text-center p-3">
+          <svg viewBox="0 0 760 90" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:760px">
+            <rect width="760" height="90" rx="8" fill="#f5f9f6" stroke="#e5ece7" stroke-width="1"/>
+            <rect y="0" width="760" height="28" fill="#e9f6ee" stroke="#c8dece" stroke-width="0.8"/>
+            <text x="10"  y="18" fill="#68766e" font-size="10" font-family="sans-serif">File</text>
+            <text x="40"  y="18" fill="#68766e" font-size="10" font-family="sans-serif">Home</text>
+            <text x="80"  y="18" fill="#68766e" font-size="10" font-family="sans-serif">Insert</text>
+            <text x="118" y="18" fill="#68766e" font-size="10" font-family="sans-serif">Page Layout</text>
+            <rect x="186" y="0" width="70" height="28" fill="#103d2a" rx="4 4 0 0"/>
+            <text x="221" y="18" fill="#fff" font-size="10" font-family="sans-serif" text-anchor="middle" font-weight="700">Formulas</text>
+            <text x="264" y="18" fill="#68766e" font-size="10" font-family="sans-serif">Data</text>
+            <rect y="28" width="760" height="62" fill="#fff"/>
+            <rect y="31" x="4"   width="130" height="54" rx="4" fill="#f5f9f6" stroke="#d4e5d8"/>
+            <text x="69"  y="55" fill="#16864b" font-size="14" text-anchor="middle">∑</text>
+            <text x="69"  y="68" fill="#17251d" font-size="8"  text-anchor="middle" font-family="sans-serif" font-weight="700">Function Library</text>
+            <text x="69"  y="80" fill="#999"    font-size="7"  text-anchor="middle" font-family="sans-serif">Insert Fn, AutoSum, Math…</text>
+            <rect y="31" x="138" width="120" height="54" rx="4" fill="#f5f9f6" stroke="#d4e5d8"/>
+            <text x="198" y="55" fill="#16864b" font-size="14" text-anchor="middle">🏷️</text>
+            <text x="198" y="68" fill="#17251d" font-size="8"  text-anchor="middle" font-family="sans-serif" font-weight="700">Defined Names</text>
+            <text x="198" y="80" fill="#999"    font-size="7"  text-anchor="middle" font-family="sans-serif">Name Manager, Define Name</text>
+            <rect y="31" x="262" width="120" height="54" rx="4" fill="#f5f9f6" stroke="#d4e5d8"/>
+            <text x="322" y="55" fill="#16864b" font-size="14" text-anchor="middle">🔎</text>
+            <text x="322" y="68" fill="#17251d" font-size="8"  text-anchor="middle" font-family="sans-serif" font-weight="700">Formula Auditing</text>
+            <text x="322" y="80" fill="#999"    font-size="7"  text-anchor="middle" font-family="sans-serif">Trace Precedents, Error Check</text>
+            <rect y="31" x="386" width="120" height="54" rx="4" fill="#f5f9f6" stroke="#d4e5d8"/>
+            <text x="446" y="55" fill="#16864b" font-size="14" text-anchor="middle">⚙️</text>
+            <text x="446" y="68" fill="#17251d" font-size="8"  text-anchor="middle" font-family="sans-serif" font-weight="700">Calculation</text>
+            <text x="446" y="80" fill="#999"    font-size="7"  text-anchor="middle" font-family="sans-serif">Auto, Manual, Calc Now</text>
+          </svg>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6">
+            <div class="feature-card h-100">
+              <i class="bi bi-calculator" style="color:#16864b;background:#e9f6ee"></i>
+              <h3>1. Function Library Group</h3>
+              <p>This is the most important group in the Formulas tab. It gives you access to all of Excel's built-in functions, organised into categories:</p>
+              <p><strong>Insert Function (Shift+F3):</strong> Opens a dialog where you can search for any function and get help with its arguments.</p>
+              <p><strong>AutoSum (Alt+=):</strong> Quickly inserts SUM, Average, Count, Max, or Min.</p>
+              <p><strong>Recently Used:</strong> Shows the functions you have used most.</p>
+              <p><strong>Financial:</strong> PMT, NPV, IRR for financial calculations.</p>
+              <p><strong>Logical:</strong> IF, AND, OR, NOT for conditional logic.</p>
+              <p><strong>Text:</strong> LEN, UPPER, LOWER, TRIM, CONCATENATE.</p>
+              <p><strong>Date &amp; Time:</strong> TODAY, NOW, YEAR, MONTH, DAY.</p>
+              <p><strong>Math &amp; Trig:</strong> SUM, SUMIF, ROUND, ABS, POWER.</p>
+              <p><strong>Statistical:</strong> AVERAGE, COUNT, COUNTA, MAX, MIN.</p>
+              <p><strong>Lookup &amp; Reference:</strong> VLOOKUP, HLOOKUP, INDEX, MATCH.</p>
+              <div class="definition-strip" style="font-size:.82rem">Shortcut: <kbd>Shift + F3</kbd> — Insert Function dialog</div>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div class="feature-card h-100">
+              <i class="bi bi-tag-fill" style="color:#16864b;background:#e9f6ee"></i>
+              <h3>2. Defined Names Group</h3>
+              <p>Instead of remembering cell addresses like B2:B50, you can give a range a meaningful name like <code>Marks</code> or <code>SalesData</code>. This makes formulas much easier to read.</p>
+              <p><strong>Name Manager (Ctrl+F3):</strong> Create, edit, and delete named ranges in one place.</p>
+              <p><strong>Define Name:</strong> Give the selected range a name.</p>
+              <p><strong>Use in Formula:</strong> Insert a named range directly into a formula.</p>
+              <p><strong>Create from Selection:</strong> Automatically create names from row or column labels.</p>
+              <p>Example: Instead of <code>=SUM(B2:B50)</code> you can write <code>=SUM(Marks)</code>.</p>
+              <div class="definition-strip" style="font-size:.82rem">Shortcut: <kbd>Ctrl + F3</kbd> — Name Manager</div>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div class="feature-card h-100">
+              <i class="bi bi-bug" style="color:#16864b;background:#e9f6ee"></i>
+              <h3>3. Formula Auditing Group</h3>
+              <p>These tools help you <strong>understand, trace, and fix formulas</strong>.</p>
+              <p><strong>Trace Precedents:</strong> Draws arrows showing which cells the selected formula uses.</p>
+              <p><strong>Trace Dependents:</strong> Draws arrows showing which cells depend on the selected cell.</p>
+              <p><strong>Remove Arrows:</strong> Removes the trace arrows from the sheet.</p>
+              <p><strong>Show Formulas (Ctrl+`):</strong> Toggles between showing formula results and showing the formula text in every cell.</p>
+              <p><strong>Error Checking:</strong> Finds and fixes formula errors like #DIV/0!, #VALUE!, #REF!.</p>
+              <p><strong>Evaluate Formula:</strong> Steps through a formula one part at a time to show how Excel calculates it.</p>
+              <p><strong>Watch Window:</strong> Monitors cells from other sheets without switching to them.</p>
+              <div class="definition-strip" style="font-size:.82rem">Shortcut: <kbd>Ctrl + `</kbd> — Toggle Show Formulas</div>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div class="feature-card h-100">
+              <i class="bi bi-gear" style="color:#16864b;background:#e9f6ee"></i>
+              <h3>4. Calculation Group</h3>
+              <p>Controls <strong>when and how Excel recalculates</strong> formulas.</p>
+              <p><strong>Calculation Options:</strong></p>
+              <ul style="color:var(--muted);line-height:2">
+                <li><strong>Automatic</strong> — Excel recalculates every formula every time any value changes (default).</li>
+                <li><strong>Automatic Except for Data Tables</strong> — Recalculates formulas but not data tables.</li>
+                <li><strong>Manual</strong> — Excel only recalculates when you press <kbd>F9</kbd>. Useful for very large workbooks that are slow to calculate.</li>
+              </ul>
+              <p><strong>Calculate Now (F9):</strong> Forces Excel to recalculate all formulas immediately.</p>
+              <p><strong>Calculate Sheet (Shift+F9):</strong> Recalculates only the active worksheet.</p>
+              <div class="definition-strip" style="font-size:.82rem">Shortcut: <kbd>F9</kbd> — Calculate Now &nbsp;|&nbsp; <kbd>Shift+F9</kbd> — Calculate Sheet</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Common Formulas Table -->
+        <div class="section-heading text-center mt-5 mb-4">
+          <span class="section-tag">FORMULAS</span>
+          <h2>Common Excel Formulas</h2>
+        </div>
+        <div class="table-responsive formula-table-wrap mb-5">
+          <table class="table formula-table align-middle mb-0">
+            <thead><tr><th>Function</th><th>Formula Example</th><th>What it does</th></tr></thead>
+            <tbody>
+              <tr><td><span class="function-pill">SUM</span></td><td><code>=SUM(B2:B10)</code></td><td>Adds all numbers in the range B2 to B10</td></tr>
+              <tr><td><span class="function-pill">AVERAGE</span></td><td><code>=AVERAGE(B2:B10)</code></td><td>Calculates the average of the range</td></tr>
+              <tr><td><span class="function-pill">MAX</span></td><td><code>=MAX(B2:B10)</code></td><td>Returns the largest value in the range</td></tr>
+              <tr><td><span class="function-pill">MIN</span></td><td><code>=MIN(B2:B10)</code></td><td>Returns the smallest value in the range</td></tr>
+              <tr><td><span class="function-pill">COUNT</span></td><td><code>=COUNT(B2:B10)</code></td><td>Counts how many cells contain numbers</td></tr>
+              <tr><td><span class="function-pill">COUNTA</span></td><td><code>=COUNTA(A2:A10)</code></td><td>Counts all non-empty cells (text or number)</td></tr>
+              <tr><td><span class="function-pill">IF</span></td><td><code>=IF(B2&gt;=50,"Pass","Fail")</code></td><td>Returns one result if the condition is true, another if false</td></tr>
+              <tr><td><span class="function-pill">SUMIF</span></td><td><code>=SUMIF(A2:A10,"A",B2:B10)</code></td><td>Adds values only where a condition is met</td></tr>
+              <tr><td><span class="function-pill">VLOOKUP</span></td><td><code>=VLOOKUP(D2,A2:C10,3,0)</code></td><td>Searches for a value and returns a result from a matching row</td></tr>
+              <tr><td><span class="function-pill">TODAY</span></td><td><code>=TODAY()</code></td><td>Returns today's date</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Formulas Shortcuts -->
+        <div class="section-heading text-center mb-4">
+          <span class="section-tag">SHORTCUTS</span>
+          <h2>Formulas Tab Shortcut Keys</h2>
+        </div>
+        <div class="shortcut-group">
+          <div class="shortcut-group-title"><i class="bi bi-calculator me-2"></i>Formulas Tab Shortcuts</div>
+          <div class="row">
+            <div class="col-md-6">
+              <div class="shortcut-row"><kbd>Shift + F3</kbd><span>Open Insert Function dialog</span></div>
+              <div class="shortcut-row"><kbd>Alt + =</kbd><span>AutoSum the selected range</span></div>
+              <div class="shortcut-row"><kbd>Ctrl + F3</kbd><span>Open Name Manager</span></div>
+              <div class="shortcut-row"><kbd>Ctrl + `</kbd><span>Show / Hide formulas in all cells</span></div>
+            </div>
+            <div class="col-md-6">
+              <div class="shortcut-row"><kbd>F9</kbd><span>Recalculate all formulas now</span></div>
+              <div class="shortcut-row"><kbd>Shift + F9</kbd><span>Recalculate the active sheet only</span></div>
+              <div class="shortcut-row"><kbd>F2</kbd><span>Edit the selected cell's formula</span></div>
+              <div class="shortcut-row"><kbd>Ctrl + Shift + A</kbd><span>Insert function arguments</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="text-center mt-5">
+          <a href="index.html" class="btn btn-outline-success me-3"><i class="bi bi-arrow-left me-2"></i>Back to Home</a>
+          <a href="sania.html" class="btn btn-excel">Next: Sania's Page <i class="bi bi-arrow-right ms-2"></i></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+      <a class="footer-brand" href="index.html"><span class="brand-mark">X</span> Excel Academy</a>
+      <p class="mb-0">Group Presentation | Mahnoor · Sania · Noor · Eman</p>
+      <span>© <span id="year"></span> Excel Academy</span>
+    </div>
+  </footer>
+  <button id="backToTop" class="back-to-top" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

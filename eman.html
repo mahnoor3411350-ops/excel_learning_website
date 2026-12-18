@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eman | Excel Academy</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html"><span class="brand-mark">X</span> Excel Academy</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-label="Toggle">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="mahnoor.html">Mahnoor</a></li>
+          <li class="nav-item"><a class="nav-link" href="sania.html">Sania</a></li>
+          <li class="nav-item"><a class="nav-link" href="noor.html">Noor</a></li>
+          <li class="nav-item"><a class="nav-link active" href="eman.html">Eman</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main style="padding-top:72px">
+
+    <!-- HERO -->
+    <div class="member-page-hero" style="background:linear-gradient(120deg,#0c3826,#16864b)">
+      <div class="container">
+        <div class="hello-greeting">Hello! 👋</div>
+        <div class="member-page-name">Eman</div>
+        <p class="member-page-intro">
+          I am a <strong>BSCS 1st Semester</strong> student. In this presentation I have covered three important tabs of Microsoft Excel — the <strong>Data Tab</strong>, the <strong>Review Tab</strong>, and the <strong>View Tab</strong> — with shortcut keys.
+        </p>
+      </div>
+    </div>
+
+    <!-- ══════════════════════════════
+         DATA TAB
+    ══════════════════════════════ -->
+    <section class="section-pad" id="datatab">
+      <div class="container">
+
+        <div class="section-heading text-center">
+          <span class="section-tag">DATA TAB</span>
+          <h2>The Data Tab</h2>
+          <p>The Data Tab contains tools for <strong>importing, connecting, sorting, filtering, and analysing data</strong>. It is especially useful when working with large datasets.</p>
+        </div>
+
+        <!-- Ribbon diagram -->
+        <div class="content-card mb-5 text-center p-3">
+          <svg viewBox="0 0 760 90" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:760px">
+            <rect width="760" height="90" rx="8" fill="#f5f9f6" stroke="#e5ece7" stroke-width="1"/>
+            <rect y="0" width="760" height="28" fill="#e9f6ee" stroke="#c8dece" stroke-width="0.8"/>
+            <text x="10"  y="18" fill="#68766e" font-size="10" font-family="sans-serif">File</text>
+            <text x="40"  y="18" fill="#68766e" font-size="10" font-family="sans-serif">Home</text>
+            <text x="80"  y="18" fill="#68766e" font-size="10" font-family="sans-serif">Insert</text>
+            <text x="120" y="18" fill="#68766e" font-size="10" font-family="sans-serif">Page Layout</text>
+            <text x="193" y="18" fill="#68766e" font-size="10" font-family="sans-serif">Formulas</text>
+            <rect x="244" y="0" width="44" height="28" fill="#103d2a" rx="4 4 0 0"/>
+            <text x="266" y="18" fill="#fff" font-size="10" font-family="sans-serif" text-anchor="middle" font-weight="700">Data</text>
+            <text x="296" y="18" fill="#68766e" font-size="10" font-family="sans-serif">Review</text>
+            <text x="340" y="18" fill="#68766e" font-size="10" font-family="sans-serif">View</text>
+            <rect y="28" width="760" height="62" fill="#fff"/>
+            <!-- Get & Transform -->
+            <rect y="31" x="4"   width="110" height="54" rx="4" fill="#f5f9f6" stroke="#d4e5d8"/>
+            <text x="59"  y="55" fill="#16864b" font-size="14" text-anchor="middle">🔗</text>
+            <text x="59"  y="68" fill="#17251d" font-size="8"  text-anchor="middle" font-family="sans-serif" font-weight="700">Get &amp; Transform</text>
+            <text x="59"  y="80" fill="#999"    font-size="7"  text-anchor="middle" font-family="sans-serif">From Web, From File</text>
+            <!-- Queries & Connections -->
+            <rect y="31" x="118" width="110" height="54" rx="4" fill="#f5f9f6" stroke="#d4e5d8"/>
+            <text x="173" y="55" fill="#16864b" font-size="14" text-anchor="middle">🔄</text>
+            <text x="173" y="68" fill="#17251d" font-size="8"  text-anchor="middle" font-family="sans-serif" font-weight="700">Queries &amp; Connections</text>
+            <text x="173" y="80" fill="#999"    font-size="7"  text-anchor="middle" font-family="sans-serif">Refresh All, Properties</text>
+            <!-- Sort & Filter -->
+            <rect y="31" x="232" width="110" height="54" rx="4" fill="#f5f9f6" stroke="#d4e5d8"/>
+            <text x="287" y="55" fill="#16864b" font-size="14" text-anchor="middle">🔽</text>
+            <text x="287" y="68" fill="#17251d" font-size="8"  text-anchor="middle" font-family="sans-serif" font-weight="700">Sort &amp; Filter</text>
+            <text x="287" y="80" fill="#999"    font-size="7"  text-anchor="middle" font-family="sans-serif">Sort A-Z, Filter, Clear</text>
+            <!-- Data Tools -->
+            <rect y="31" x="346" width="110" height="54" rx="4" fill="#f5f9f6" stroke="#d4e5d8"/>
+            <text x="401" y="55" fill="#16864b" font-size="14" text-anchor="middle">🛠️</text>
+            <text x="401" y="68" fill="#17251d" font-size="8"  text-anchor="middle" font-family="sans-serif" font-weight="700">Data Tools</text>
+            <text x="401" y="80" fill="#999"    font-size="7"  text-anchor="middle" font-family="sans-serif">Text to Columns, Remove Dup</text>
+            <!-- Forecast -->
+            <rect y="31" x="460" width="90" height="54" rx="4" fill="#f5f9f6" stroke="#d4e5d8"/>
+            <text x="505" y="55" fill="#16864b" font-size="14" text-anchor="middle">📈</text>
+            <text x="505" y="68" fill="#17251d" font-size="8"  text-anchor="middle" font-family="sans-serif" font-weight="700">Forecast</text>
+            <text x="505" y="80" fill="#999"    font-size="7"  text-anchor="middle" font-family="sans-serif">What-If Analysis</text>
+            <!-- Outline -->
+            <rect y="31" x="554" width="90" height="54" rx="4" fill="#f5f9f6" stroke="#d4e5d8"/>
+            <text x="599" y="55" fill="#16864b" font-size="14" text-anchor="middle">📋</text>
+            <text x="599" y="68" fill="#17251d" font-size="8"  text-anchor="middle" font-family="sans-serif" font-weight="700">Outline</text>
+            <text x="599" y="80" fill="#999"    font-size="7"  text-anchor="middle" font-family="sans-serif">Group, Ungroup, Subtotal</text>
+          </svg>
+        </div>
+
+        <!-- Group Cards -->
+        <div class="row g-4">
+
+          <div class="col-md-6 col-lg-4">
+            <div class="feature-card h-100">
+              <i class="bi bi-cloud-download" style="color:#16864b;background:#e9f6ee"></i>
+              <h3>1. Get &amp; Transform Data</h3>
+              <p>This group lets you <strong>import data into Excel from external sources</strong> without typing it manually.</p>
+              <p><strong>From Text/CSV:</strong> Import data from a .txt or .csv file.</p>
+              <p><strong>From Web:</strong> Pull data directly from a web page.</p>
+              <p><strong>From Excel Workbook:</strong> Import data from another Excel file.</p>
+              <p><strong>Get Data:</strong> Connect to databases, SharePoint, Azure, and many other sources.</p>
+              <p>Once imported, you can clean and transform the data using <strong>Power Query Editor</strong> before loading it into the worksheet.</p>
+              <div class="definition-strip" style="font-size:.82rem">Data → Get Data → From File / From Web</div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="feature-card h-100">
+              <i class="bi bi-arrow-repeat" style="color:#16864b;background:#e9f6ee"></i>
+              <h3>2. Queries &amp; Connections</h3>
+              <p>Once data is linked to an external source, this group manages the connection.</p>
+              <p><strong>Refresh All (Ctrl+Alt+F5):</strong> Updates all data connections and PivotTables to reflect the latest data from the source.</p>
+              <p><strong>Refresh:</strong> Updates only the selected query or connection.</p>
+              <p><strong>Connections:</strong> Shows all external connections linked to this workbook and lets you edit or remove them.</p>
+              <p><strong>Queries &amp; Connections Pane:</strong> Opens a side panel listing all Power Query queries in the workbook.</p>
+              <div class="definition-strip" style="font-size:.82rem">Shortcut: <kbd>Ctrl + Alt + F5</kbd> — Refresh All</div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="feature-card h-100">
+              <i class="bi bi-funnel-fill" style="color:#16864b;background:#e9f6ee"></i>
+              <h3>3. Sort &amp; Filter Group</h3>
+              <p>This group organises and displays data in the order you need.</p>
+              <p><strong>Sort A to Z / Z to A:</strong> Sorts text alphabetically or numbers smallest to largest (and vice versa).</p>
+              <p><strong>Sort (Custom):</strong> Sort by multiple columns — first by department, then by name, for example.</p>
+              <p><strong>Filter (Ctrl+Shift+L):</strong> Adds dropdown arrows to column headers so you can display only rows that match your chosen criteria.</p>
+              <p><strong>Clear:</strong> Removes the applied filter but keeps the filter arrows.</p>
+              <p><strong>Reapply:</strong> Re-runs the current filter after data has changed.</p>
+              <p><strong>Advanced:</strong> Filter using complex criteria entered in a separate range on the sheet.</p>
+              <div class="definition-strip" style="font-size:.82rem">Shortcut: <kbd>Ctrl + Shift + L</kbd> — Toggle AutoFilter</div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="feature-card h-100">
+              <i class="bi bi-tools" style="color:#16864b;background:#e9f6ee"></i>
+              <h3>4. Data Tools Group</h3>
+              <p>These tools help you <strong>clean, validate, and split data</strong>.</p>
+              <p><strong>Text to Columns:</strong> Splits one column of data into several. For example, a column containing "Ali Khan" can be split into separate First Name and Last Name columns.</p>
+              <p><strong>Remove Duplicates:</strong> Finds and deletes duplicate rows from a dataset — keeping only one copy of each unique record.</p>
+              <p><strong>Data Validation:</strong> Sets rules on what can be entered in a cell. For example, only numbers between 0 and 100, or only dates in a specific year.</p>
+              <p><strong>Consolidate:</strong> Combines data from multiple ranges or sheets into a single summary.</p>
+              <p><strong>Flash Fill (Ctrl+E):</strong> Automatically fills a column by detecting a pattern from the data you have already typed.</p>
+              <div class="definition-strip" style="font-size:.82rem">Shortcut: <kbd>Ctrl + E</kbd> — Flash Fill &nbsp;|&nbsp; <kbd>Alt + D + L</kbd> — Data Validation</div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="feature-card h-100">
+              <i class="bi bi-graph-up-arrow" style="color:#16864b;background:#e9f6ee"></i>
+              <h3>5. Forecast Group</h3>
+              <p>These tools let you <strong>analyse scenarios and predict future values</strong>.</p>
+              <p><strong>What-If Analysis:</strong> Explores different possible outcomes without changing your actual data:</p>
+              <ul style="color:var(--muted);line-height:2;font-size:.88rem">
+                <li><strong>Goal Seek:</strong> Finds the input value needed to achieve a specific result. For example, what mark does a student need in the final exam to pass?</li>
+                <li><strong>Scenario Manager:</strong> Creates and saves multiple sets of values to compare different situations.</li>
+                <li><strong>Data Table:</strong> Shows how changing one or two inputs affects a formula's result.</li>
+              </ul>
+              <p><strong>Forecast Sheet:</strong> Creates a chart and forecast worksheet based on existing time-series data.</p>
+              <div class="definition-strip" style="font-size:.82rem">Data → Forecast → What-If Analysis → Goal Seek</div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="feature-card h-100">
+              <i class="bi bi-layout-sidebar-inset" style="color:#16864b;background:#e9f6ee"></i>
+              <h3>6. Outline Group</h3>
+              <p>The Outline group lets you <strong>group rows or columns</strong> so you can collapse them to hide detail and show only the summary.</p>
+              <p><strong>Group:</strong> Selects rows or columns and groups them together. A collapse button (– or +) appears on the side so you can hide or show that section.</p>
+              <p><strong>Ungroup:</strong> Removes a grouping.</p>
+              <p><strong>Subtotal:</strong> Automatically inserts subtotal rows for each group in a sorted list — with SUM, COUNT, AVERAGE, etc.</p>
+              <p><strong>Show Detail / Hide Detail:</strong> Expands or collapses the grouped rows or columns.</p>
+              <div class="definition-strip" style="font-size:.82rem">Shortcut: <kbd>Alt + Shift + →</kbd> Group &nbsp;|&nbsp; <kbd>Alt + Shift + ←</kbd> Ungroup</div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Data Tab Shortcuts -->
+        <div class="section-heading text-center mt-5 mb-4">
+          <span class="section-tag">SHORTCUTS</span>
+          <h2>Data Tab Shortcut Keys</h2>
+        </div>
+        <div class="shortcut-group mb-2">
+          <div class="shortcut-group-title"><i class="bi bi-database me-2"></i>Data Tab Shortcuts</div>
+          <div class="row">
+            <div class="col-md-6">
+              <div class="shortcut-row"><kbd>Ctrl + Shift + L</kbd><span>Turn AutoFilter on or off</span></div>
+              <div class="shortcut-row"><kbd>Alt + D + S</kbd><span>Open Sort dialog</span></div>
+              <div class="shortcut-row"><kbd>Ctrl + E</kbd><span>Flash Fill</span></div>
+              <div class="shortcut-row"><kbd>Alt + D + L</kbd><span>Data Validation</span></div>
+            </div>
+            <div class="col-md-6">
+              <div class="shortcut-row"><kbd>Ctrl + Alt + F5</kbd><span>Refresh All connections</span></div>
+              <div class="shortcut-row"><kbd>Alt + Shift + →</kbd><span>Group selected rows or columns</span></div>
+              <div class="shortcut-row"><kbd>Alt + Shift + ←</kbd><span>Ungroup selected rows or columns</span></div>
+              <div class="shortcut-row"><kbd>Alt + D + B</kbd><span>Subtotals dialog</span></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════
+         REVIEW TAB
+    ══════════════════════════════ -->
+    <section class="section-pad soft-bg" id="reviewtab">
+      <div class="container">
+
+        <div class="section-heading text-center">
+          <span class="section-tag">REVIEW TAB</span>
+          <h2>The Review Tab</h2>
+          <p>The Review Tab contains tools for <strong>checking, commenting, protecting, and sharing</strong> your workbook. It is especially useful when multiple people work on the same file.</p>
+        </div>
+
+        <!-- Ribbon diagram -->
+        <div class="content-card mb-5 text-center p-3">
+          <svg viewBox="0 0 760 90" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:760px">
+            <rect width="760" height="90" rx="8" fill="#f5f9f6" stroke="#e5ece7" stroke-width="1"/>
+            <rect y="0" width="760" height="28" fill="#e9f6ee" stroke="#c8dece" stroke-width="0.8"/>
+            <text x="10"  y="18" fill="#68766e" font-size="10" font-family="sans-serif">File</text>
+            <text x="40"  y="18" fill="#68766e" font-size="10" font-family="sans-serif">Home</text>
+            <text x="80"  y="18" fill="#68766e" font-size="10" font-family="sans-serif">Insert</text>
+            <text x="120" y="18" fill="#68766e" font-size="10" font-family="sans-serif">Page Layout</text>
+            <text x="193" y="18" fill="#68766e" font-size="10" font-family="sans-serif">Formulas</text>
+            <text x="244" y="18" fill="#68766e" font-size="10" font-family="sans-serif">Data</text>
+            <rect x="284" y="0" width="56" height="28" fill="#103d2a" rx="4 4 0 0"/>
+            <text x="312" y="18" fill="#fff" font-size="10" font-family="sans-serif" text-anchor="middle" font-weight="700">Review</text>
+            <text x="348" y="18" fill="#68766e" font-size="10" font-family="sans-serif">View</text>
+            <rect y="28" width="760" height="62" fill="#fff"/>
+            <!-- Proofing -->
+            <rect y="31" x="4"   width="100" height="54" rx="4" fill="#f5f9f6" stroke="#d4e5d8"/>
+            <text x="54"  y="55" fill="#16864b" font-size="14" text-anchor="middle">🔡</text>
+            <text x="54"  y="68" fill="#17251d" font-size="8"  text-anchor="middle" font-family="sans-serif" font-weight="700">Proofing</text>
+            <text x="54"  y="80" fill="#999"    font-size="7"  text-anchor="middle" font-family="sans-serif">Spelling, Thesaurus</text>
+            <!-- Accessibility -->
+            <rect y="31" x="108" width="100" height="54" rx="4" fill="#f5f9f6" stroke="#d4e5d8"/>
+            <text x="158" y="55" fill="#16864b" font-size="14" text-anchor="middle">♿</text>
+            <text x="158" y="68" fill="#17251d" font-size="8"  text-anchor="middle" font-family="sans-serif" font-weight="700">Accessibility</text>
+            <text x="158" y="80" fill="#999"    font-size="7"  text-anchor="middle" font-family="sans-serif">Check Accessibility</text>
+            <!-- Insights -->
+            <rect y="31" x="212" width="100" height="54" rx="4" fill="#f5f9f6" stroke="#d4e5d8"/>
+            <text x="262" y="55" fill="#16864b" font-size="14" text-anchor="middle">💡</text>
+            <text x="262" y="68" fill="#17251d" font-size="8"  text-anchor="middle" font-family="sans-serif" font-weight="700">Insights</text>
+            <text x="262" y="80" fill="#999"    font-size="7"  text-anchor="middle" font-family="sans-serif">Smart Lookup</text>
+            <!-- Comments -->
+            <rect y="31" x="316" width="100" height="54" rx="4" fill="#f5f9f6" stroke="#d4e5d8"/>
+            <text x="366" y="55" fill="#16864b" font-size="14" text-anchor="middle">💬</text>
+            <text x="366" y="68" fill="#17251d" font-size="8"  text-anchor="middle" font-family="sans-serif" font-weight="700">Comments</text>
+            <text x="366" y="80" fill="#999"    font-size="7"  text-anchor="middle" font-family="sans-serif">New, Delete, Show All</text>
+            <!-- Notes -->
+            <rect y="31" x="420" width="90" height="54" rx="4" fill="#f5f9f6" stroke="#d4e5d8"/>
+            <text x="465" y="55" fill="#16864b" font-size="14" text-anchor="middle">📝</text>
+            <text x="465" y="68" fill="#17251d" font-size="8"  text-anchor="middle" font-family="sans-serif" font-weight="700">Notes</text>
+            <text x="465" y="80" fill="#999"    font-size="7"  text-anchor="middle" font-family="sans-serif">New Note, Show Notes</text>
+            <!-- Protect -->
+            <rect y="31" x="514" width="100" height="54" rx="4" fill="#f5f9f6" stroke="#d4e5d8"/>
+            <text x="564" y="55" fill="#16864b" font-size="14" text-anchor="middle">🔒</text>
+            <text x="564" y="68" fill="#17251d" font-size="8"  text-anchor="middle" font-family="sans-serif" font-weight="700">Protect</text>
+            <text x="564" y="80" fill="#999"    font-size="7"  text-anchor="middle" font-family="sans-serif">Sheet, Workbook</text>
+          </svg>
+        </div>
+
+        <div class="row g-4">
+
+          <div class="col-md-6 col-lg-4">
+            <div class="feature-card h-100">
+              <i class="bi bi-spell-check" style="color:#16864b;background:#e9f6ee"></i>
+              <h3>1. Proofing Group</h3>
+              <p><strong>Spelling (F7):</strong> Checks the entire worksheet for spelling mistakes, just like a word processor. It highlights errors and suggests corrections.</p>
+              <p><strong>Thesaurus (Shift+F7):</strong> Suggests synonyms (alternative words with the same meaning) for the selected word.</p>
+              <p><strong>Translate:</strong> Translates selected text into another language using Microsoft Translator.</p>
+              <div class="definition-strip" style="font-size:.82rem">Shortcut: <kbd>F7</kbd> — Spelling Check &nbsp;|&nbsp; <kbd>Shift + F7</kbd> — Thesaurus</div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="feature-card h-100">
+              <i class="bi bi-chat-square-text-fill" style="color:#16864b;background:#e9f6ee"></i>
+              <h3>2. Comments Group</h3>
+              <p>Comments let you <strong>attach a note to a cell</strong> without changing the cell's value. They are visible when you hover over or click the cell. Very useful when multiple people review the same file.</p>
+              <p><strong>New Comment (Ctrl+Alt+M):</strong> Adds a threaded comment to the selected cell. Others can reply to it, creating a conversation thread.</p>
+              <p><strong>Delete:</strong> Removes the comment from the selected cell.</p>
+              <p><strong>Previous / Next:</strong> Navigates between all comments in the worksheet.</p>
+              <p><strong>Show All Comments:</strong> Makes every comment visible at once instead of on hover.</p>
+              <div class="definition-strip" style="font-size:.82rem">Shortcut: <kbd>Ctrl + Alt + M</kbd> — New Comment</div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="feature-card h-100">
+              <i class="bi bi-sticky-fill" style="color:#16864b;background:#e9f6ee"></i>
+              <h3>3. Notes Group</h3>
+              <p>Notes are the <strong>older style of cell annotation</strong> (previously called Comments in older versions of Excel). They are plain yellow sticky-note style boxes — they do not support threaded replies like modern Comments.</p>
+              <p><strong>New Note (Shift+F2):</strong> Adds a simple text note to the selected cell. A small red triangle appears in the top-right corner of the cell to indicate a note is attached.</p>
+              <p><strong>Show / Hide Notes:</strong> Shows or hides the note box for the selected cell.</p>
+              <p><strong>Show All Notes:</strong> Displays every note in the worksheet simultaneously.</p>
+              <div class="definition-strip" style="font-size:.82rem">Shortcut: <kbd>Shift + F2</kbd> — Insert or Edit Note</div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="feature-card h-100">
+              <i class="bi bi-shield-lock-fill" style="color:#16864b;background:#e9f6ee"></i>
+              <h3>4. Protect Group</h3>
+              <p>The Protect group controls <strong>who can edit</strong> the worksheet or workbook.</p>
+              <p><strong>Protect Sheet:</strong> Locks the active worksheet so other users cannot edit cells, delete rows, or change formatting. You can set a password and choose exactly which actions are still allowed.</p>
+              <p><strong>Protect Workbook:</strong> Prevents users from adding, deleting, renaming, or moving worksheets. It also protects the workbook's window layout.</p>
+              <p><strong>Allow Edit Ranges:</strong> Specifies which ranges of cells certain users are allowed to edit, even when the sheet is protected.</p>
+              <p><strong>Unprotect Sheet:</strong> Removes the protection (requires the password if one was set).</p>
+              <div class="definition-strip" style="font-size:.82rem">Review → Protect → Protect Sheet / Protect Workbook</div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="feature-card h-100">
+              <i class="bi bi-lightbulb-fill" style="color:#16864b;background:#e9f6ee"></i>
+              <h3>5. Insights Group</h3>
+              <p><strong>Smart Lookup:</strong> Searches the web for information about the selected word or phrase directly inside Excel, using Bing. The results appear in a side panel without leaving the application.</p>
+              <p>This is useful when you encounter an unfamiliar term in your data and want a quick definition or reference without opening a browser.</p>
+              <div class="definition-strip" style="font-size:.82rem">Review → Insights → Smart Lookup</div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="feature-card h-100">
+              <i class="bi bi-universal-access" style="color:#16864b;background:#e9f6ee"></i>
+              <h3>6. Accessibility Group</h3>
+              <p><strong>Check Accessibility:</strong> Scans the workbook and identifies content that may be difficult for people with disabilities to read or use — for example, charts without alt text or tables without clear headers.</p>
+              <p>It opens the Accessibility Checker pane which lists issues and suggests how to fix each one, helping to make spreadsheets more inclusive.</p>
+              <div class="definition-strip" style="font-size:.82rem">Review → Accessibility → Check Accessibility</div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Review Shortcuts -->
+        <div class="section-heading text-center mt-5 mb-4">
+          <span class="section-tag">SHORTCUTS</span>
+          <h2>Review Tab Shortcut Keys</h2>
+        </div>
+        <div class="shortcut-group mb-2">
+          <div class="shortcut-group-title"><i class="bi bi-check-circle me-2"></i>Review Tab Shortcuts</div>
+          <div class="row">
+            <div class="col-md-6">
+              <div class="shortcut-row"><kbd>F7</kbd><span>Check spelling in the worksheet</span></div>
+              <div class="shortcut-row"><kbd>Shift + F7</kbd><span>Open Thesaurus</span></div>
+              <div class="shortcut-row"><kbd>Ctrl + Alt + M</kbd><span>Insert a new Comment</span></div>
+            </div>
+            <div class="col-md-6">
+              <div class="shortcut-row"><kbd>Shift + F2</kbd><span>Insert or edit a Note</span></div>
+              <div class="shortcut-row"><kbd>Alt + R + P + S</kbd><span>Protect Sheet</span></div>
+              <div class="shortcut-row"><kbd>Alt + R + P + W</kbd><span>Protect Workbook</span></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════
+         VIEW TAB
+    ══════════════════════════════ -->
+    <section class="section-pad" id="viewtab">
+      <div class="container">
+
+        <div class="section-heading text-center">
+          <span class="section-tag">VIEW TAB</span>
+          <h2>The View Tab</h2>
+          <p>The View Tab controls <strong>how the worksheet looks on your screen</strong>. It does not change the data — it changes how you see and navigate it.</p>
+        </div>
+
+        <!-- Ribbon diagram -->
+        <div class="content-card mb-5 text-center p-3">
+          <svg viewBox="0 0 760 90" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:760px">
+            <rect width="760" height="90" rx="8" fill="#f5f9f6" stroke="#e5ece7" stroke-width="1"/>
+            <rect y="0" width="760" height="28" fill="#e9f6ee" stroke="#c8dece" stroke-width="0.8"/>
+            <text x="10"  y="18" fill="#68766e" font-size="10" font-family="sans-serif">File</text>
+            <text x="40"  y="18" fill="#68766e" font-size="10" font-family="sans-serif">Home</text>
+            <text x="80"  y="18" fill="#68766e" font-size="10" font-family="sans-serif">Insert</text>
+            <text x="120" y="18" fill="#68766e" font-size="10" font-family="sans-serif">Page Layout</text>
+            <text x="193" y="18" fill="#68766e" font-size="10" font-family="sans-serif">Formulas</text>
+            <text x="244" y="18" fill="#68766e" font-size="10" font-family="sans-serif">Data</text>
+            <text x="291" y="18" fill="#68766e" font-size="10" font-family="sans-serif">Review</text>
+            <rect x="336" y="0" width="40" height="28" fill="#103d2a" rx="4 4 0 0"/>
+            <text x="356" y="18" fill="#fff" font-size="10" font-family="sans-serif" text-anchor="middle" font-weight="700">View</text>
+            <rect y="28" width="760" height="62" fill="#fff"/>
+            <!-- Workbook Views -->
+            <rect y="31" x="4"   width="120" height="54" rx="4" fill="#f5f9f6" stroke="#d4e5d8"/>
+            <text x="64"  y="55" fill="#16864b" font-size="14" text-anchor="middle">🖥️</text>
+            <text x="64"  y="68" fill="#17251d" font-size="8"  text-anchor="middle" font-family="sans-serif" font-weight="700">Workbook Views</text>
+            <text x="64"  y="80" fill="#999"    font-size="7"  text-anchor="middle" font-family="sans-serif">Normal, Page Layout, Break</text>
+            <!-- Show -->
+            <rect y="31" x="128" width="100" height="54" rx="4" fill="#f5f9f6" stroke="#d4e5d8"/>
+            <text x="178" y="55" fill="#16864b" font-size="14" text-anchor="middle">👁️</text>
+            <text x="178" y="68" fill="#17251d" font-size="8"  text-anchor="middle" font-family="sans-serif" font-weight="700">Show</text>
+            <text x="178" y="80" fill="#999"    font-size="7"  text-anchor="middle" font-family="sans-serif">Ruler, Gridlines, Formula Bar</text>
+            <!-- Zoom -->
+            <rect y="31" x="232" width="100" height="54" rx="4" fill="#f5f9f6" stroke="#d4e5d8"/>
+            <text x="282" y="55" fill="#16864b" font-size="14" text-anchor="middle">🔍</text>
+            <text x="282" y="68" fill="#17251d" font-size="8"  text-anchor="middle" font-family="sans-serif" font-weight="700">Zoom</text>
+            <text x="282" y="80" fill="#999"    font-size="7"  text-anchor="middle" font-family="sans-serif">Zoom, 100%, Zoom Selection</text>
+            <!-- Window -->
+            <rect y="31" x="336" width="130" height="54" rx="4" fill="#f5f9f6" stroke="#d4e5d8"/>
+            <text x="401" y="55" fill="#16864b" font-size="14" text-anchor="middle">🪟</text>
+            <text x="401" y="68" fill="#17251d" font-size="8"  text-anchor="middle" font-family="sans-serif" font-weight="700">Window</text>
+            <text x="401" y="80" fill="#999"    font-size="7"  text-anchor="middle" font-family="sans-serif">New Window, Freeze Panes, Split</text>
+            <!-- Macros -->
+            <rect y="31" x="470" width="100" height="54" rx="4" fill="#f5f9f6" stroke="#d4e5d8"/>
+            <text x="520" y="55" fill="#16864b" font-size="14" text-anchor="middle">⚙️</text>
+            <text x="520" y="68" fill="#17251d" font-size="8"  text-anchor="middle" font-family="sans-serif" font-weight="700">Macros</text>
+            <text x="520" y="80" fill="#999"    font-size="7"  text-anchor="middle" font-family="sans-serif">View, Record, Use Relative</text>
+          </svg>
+        </div>
+
+        <div class="row g-4">
+
+          <div class="col-md-6 col-lg-4">
+            <div class="feature-card h-100">
+              <i class="bi bi-display" style="color:#16864b;background:#e9f6ee"></i>
+              <h3>1. Workbook Views Group</h3>
+              <p>These views change <strong>how the entire worksheet is displayed</strong> on screen.</p>
+              <p><strong>Normal:</strong> The default view — the standard grid you work in every day.</p>
+              <p><strong>Page Layout View:</strong> Shows the worksheet exactly as it will look when printed — including headers, footers, and page margins. Useful for checking the print layout.</p>
+              <p><strong>Page Break Preview:</strong> Shows where the page breaks are as blue lines on the sheet. You can drag them to adjust where new pages start when printing.</p>
+              <p><strong>Custom Views:</strong> Saves the current display settings (zoom, hidden rows, filter settings) as a named view you can return to later.</p>
+              <p><strong>Full Screen:</strong> Hides the Ribbon and status bar to maximise the worksheet area.</p>
+              <div class="definition-strip" style="font-size:.82rem">View → Workbook Views → Normal / Page Layout / Page Break Preview</div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="feature-card h-100">
+              <i class="bi bi-eye-fill" style="color:#16864b;background:#e9f6ee"></i>
+              <h3>2. Show Group</h3>
+              <p>These checkboxes toggle the <strong>visibility of screen elements</strong> on or off. None of these changes affect printing or the data itself.</p>
+              <p><strong>Ruler:</strong> Shows a ruler across the top of the sheet in Page Layout view — useful for measuring column widths in centimetres.</p>
+              <p><strong>Gridlines:</strong> Shows or hides the faint grey lines that separate cells on screen.</p>
+              <p><strong>Formula Bar:</strong> Shows or hides the formula bar above the worksheet.</p>
+              <p><strong>Headings:</strong> Shows or hides the row numbers on the left and column letters at the top.</p>
+              <div class="definition-strip" style="font-size:.82rem">View → Show → tick or untick Gridlines / Headings / Formula Bar</div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="feature-card h-100">
+              <i class="bi bi-zoom-in" style="color:#16864b;background:#e9f6ee"></i>
+              <h3>3. Zoom Group</h3>
+              <p>These controls change <strong>how large or small the worksheet appears</strong> on your screen. The actual data and print size are not affected.</p>
+              <p><strong>Zoom:</strong> Opens a dialog where you can type any percentage from 10% to 400%, or choose a preset size.</p>
+              <p><strong>100%:</strong> Resets the zoom back to the default 100% view instantly.</p>
+              <p><strong>Zoom to Selection:</strong> Zooms in automatically so the selected cells fill the screen — very useful when you want to focus on a specific area of a large sheet.</p>
+              <div class="definition-strip" style="font-size:.82rem">Shortcut: <kbd>Ctrl + Scroll Wheel</kbd> — Zoom in / out</div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="feature-card h-100">
+              <i class="bi bi-window-stack" style="color:#16864b;background:#e9f6ee"></i>
+              <h3>4. Window Group</h3>
+              <p>The Window group manages <strong>how multiple worksheets or workbooks are displayed</strong> at the same time.</p>
+              <p><strong>New Window:</strong> Opens the same workbook in a second window so you can view two sheets side by side.</p>
+              <p><strong>Arrange All:</strong> Tiles all open workbooks on screen at once — Tiled, Horizontal, Vertical, or Cascade.</p>
+              <p><strong>Freeze Panes:</strong> Locks specific rows or columns in place so they stay visible as you scroll. Options: Freeze Top Row, Freeze First Column, or Freeze Panes (custom).</p>
+              <p><strong>Split:</strong> Divides the worksheet window into two or four independent panes so you can scroll each one separately.</p>
+              <p><strong>Hide / Unhide:</strong> Hides or restores the current workbook window.</p>
+              <p><strong>View Side by Side:</strong> Places two workbooks next to each other and scrolls them simultaneously.</p>
+              <div class="definition-strip" style="font-size:.82rem">Shortcut: <kbd>Alt + W + F + R</kbd> — Freeze Top Row &nbsp;|&nbsp; <kbd>Alt + W + F + C</kbd> — Freeze First Column</div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="feature-card h-100">
+              <i class="bi bi-record-circle" style="color:#16864b;background:#e9f6ee"></i>
+              <h3>5. Macros Group</h3>
+              <p>A <strong>Macro</strong> is a recorded sequence of actions that you can play back automatically. Macros save time for repetitive tasks — for example, applying specific formatting to a report every week.</p>
+              <p><strong>View Macros (Alt+F8):</strong> Opens a list of all macros saved in the workbook. You can run, edit, or delete them.</p>
+              <p><strong>Record Macro:</strong> Starts recording every action you take in Excel. When you stop recording, all those steps are saved as a macro you can run again at any time.</p>
+              <p><strong>Use Relative References:</strong> When this is on, the macro records cell movements relative to the starting cell rather than as fixed addresses.</p>
+              <div class="definition-strip" style="font-size:.82rem">Shortcut: <kbd>Alt + F8</kbd> — View Macros &nbsp;|&nbsp; <kbd>Alt + F11</kbd> — Open VBA Editor</div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- View Shortcuts -->
+        <div class="section-heading text-center mt-5 mb-4">
+          <span class="section-tag">SHORTCUTS</span>
+          <h2>View Tab Shortcut Keys</h2>
+        </div>
+        <div class="shortcut-group">
+          <div class="shortcut-group-title"><i class="bi bi-eye me-2"></i>View Tab Shortcuts</div>
+          <div class="row">
+            <div class="col-md-6">
+              <div class="shortcut-row"><kbd>Ctrl + Scroll</kbd><span>Zoom in or out on the worksheet</span></div>
+              <div class="shortcut-row"><kbd>Alt + W + F + R</kbd><span>Freeze Top Row</span></div>
+              <div class="shortcut-row"><kbd>Alt + W + F + C</kbd><span>Freeze First Column</span></div>
+              <div class="shortcut-row"><kbd>Alt + W + S</kbd><span>Split the window</span></div>
+            </div>
+            <div class="col-md-6">
+              <div class="shortcut-row"><kbd>Alt + F8</kbd><span>Open Macros dialog</span></div>
+              <div class="shortcut-row"><kbd>Alt + F11</kbd><span>Open the VBA Editor</span></div>
+              <div class="shortcut-row"><kbd>Ctrl + F1</kbd><span>Show or hide the Ribbon</span></div>
+              <div class="shortcut-row"><kbd>Alt + W + N</kbd><span>Open a New Window</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="text-center mt-5">
+          <a href="noor.html" class="btn btn-outline-success me-3"><i class="bi bi-arrow-left me-2"></i>Noor's Page</a>
+          <a href="index.html" class="btn btn-excel">Back to Home <i class="bi bi-house ms-2"></i></a>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+      <a class="footer-brand" href="index.html"><span class="brand-mark">X</span> Excel Academy</a>
+      <p class="mb-0">Group Presentation | Mahnoor · Sania · Noor · Eman</p>
+      <span>© <span id="year"></span> Excel Academy</span>
+    </div>
+  </footer>
+
+  <button id="backToTop" class="back-to-top" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
